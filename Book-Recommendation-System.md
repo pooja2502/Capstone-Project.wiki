@@ -28,7 +28,7 @@ The proposed work is different from existing recommender systems since the exist
 ## Sprint 1
 ### Presentations (Video and Slides)
 > Deliverable 2
-* [Deliverable 2 Presentation Video]()
+* [Deliverable 2 Presentation Video]
 * [Deliverable 2 Presentation Slide](https://github.com/pooja2502/Capstone-Project/blob/main/Deliverable%202%20Presentation%20Slide.pptx)
 
 ## Sprint 2
@@ -39,9 +39,9 @@ The proposed work is different from existing recommender systems since the exist
 ## Sprint 3
 ### Presentations (Video and Slides)
 > Deliverable 4
-* [Deliverable 4 Presentation Video]()
+* [Deliverable 4 Presentation Video]
 * [Deliverable 4 Presentation Slide](https://github.com/pooja2502/Capstone-Project/blob/main/Deliverable%204%20Presentation%20Slide.pptx)
-* [Deliverable 4 Deployment Manual]()
+* [Deliverable 4 Deployment Manual]
 
 
 
