@@ -34,7 +34,7 @@ The proposed work is different from existing recommender systems since the exist
 ## Sprint 2
 ### Presentations (Video and Slides)
 > Deliverable 3
-* [Deliverable 3 Presentation Slide](https://go.screenpal.com/watch/cZhXVHVLhAP)
+* [Deliverable 3 Presentation Video](https://go.screenpal.com/watch/cZhXVHVLhAP)
 * [Deliverable 3 Presentation Slide](https://github.com/pooja2502/Capstone-Project/blob/main/Deliverable%203%20Presentation%20Slide.pptx)
 ## Sprint 3
 ### Presentations (Video and Slides)
